@@ -18,10 +18,10 @@ export default function Hero() {
                 className="md:w-1/2"
             >
                 <h1 className="text-4xl font-bold text-gray-900 dark:text-white">
-                    Hi, I'm ANURAG PANDEY
+                    Hell'o EveryOne
                 </h1>
                 <p className="mt-4 font-serif text-xl text-gray-700 dark:text-gray-300">
-                   Hi Everyone 👋Anurag Pandey a passionate Full Stack Developer who loves building fast, scalable, and visually appealing digital products.
+                   I'M 👋Anurag Pandey a passionate Full Stack Developer who loves building fast, scalable, and visually appealing digital products.
 
 I specialize in frontend development using React.js, JavaScript (ES6+), Next.js, HTML5, CSS3, and TailwindCSS, with a strong eye for clean UI and intuitive UX that keeps users engaged.
 
@@ -39,7 +39,7 @@ I’m also interested in AI-driven web experiences, integrating intelligent chat
     style={{
         
     border: '2px solid gray',
-    color:'red',
+    color:'Green',
       height: "60px",
       fontSize: "25px",
       width: "140px",
@@ -67,7 +67,7 @@ I’m also interested in AI-driven web experiences, integrating intelligent chat
   <img
     src={Pic}
     alt="Profile"
-    className="w-64 h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 object-cover rounded-full border-4 border-gray-500 shadow-lg"
+    className="w-64 h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 object-cover rounded-full border-4 border-black-500 shadow-lg"
   />
 </motion.div>
 
