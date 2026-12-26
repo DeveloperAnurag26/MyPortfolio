@@ -21,18 +21,9 @@ export default function Hero() {
                     Hell'o EveryOne
                 </h1>
                 <p className="mt-4 font-serif text-xl text-gray-700 dark:text-gray-300">
-                   I'M 👋Anurag Pandey a passionate Full Stack Developer who loves building fast, scalable, and visually appealing digital products.
+                  I'm a full stack developer who enjoys turning ideas into reliable, easy-to-use web applications. I work across the whole stack, from building responsive interfaces to designing APIs, modeling databases and deploying to the cloud.
 
-I specialize in frontend development using React.js, JavaScript (ES6+), Next.js, HTML5, CSS3, and TailwindCSS, with a strong eye for clean UI and intuitive UX that keeps users engaged.
-
-Recently, I’ve been expanding my skill set into backend development — learning Node.js, Express, and MongoDB, exploring API integration, authentication, and server-side logic to become a well-rounded developer.
-I have also learning Aws Cloud and how CI and CD Pipeline works .
-
-I’m also interested in AI-driven web experiences, integrating intelligent chatbots, personalized recommendations, and automation features into modern web applications.
-
-💡 My goal is to build impactful digital products that solve real-world problems, perform seamlessly, and deliver meaningful user experiences from front to back.
-
-🚀 Always open to collaboration, freelance projects, and full-time opportunities in Frontend or Full Stack roles.
+On the front end, I use React, TypeScript and Tailwind CSS to create fast, accessible experiences. On the back end, I build with Node.js, Express and Python, with PostgreSQL and MongoDB for data. I'm also comfortable with Git, Docker, CI/CD pipelines and AWS.
                 </p>
        <a href="/Ayush_resume.pdf" download>
   <button
